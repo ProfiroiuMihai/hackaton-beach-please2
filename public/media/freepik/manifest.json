@@ -1,0 +1,58 @@
+[
+  {
+    "file": "/media/freepik/stage-fireworks.mp4",
+    "poster": "/media/freepik/stage-fireworks.jpg",
+    "freepik_id": 6739206,
+    "title": "Dynamic video of a concert at night, captured from a low angle, showcasing vibrant fireworks",
+    "use": "hero"
+  },
+  {
+    "file": "/media/freepik/confetti-stage-lights.mp4",
+    "poster": "/media/freepik/confetti-stage-lights.jpg",
+    "freepik_id": 9916853,
+    "title": "Crowd Cheering at Music Festival with Confetti and Stage Lights",
+    "use": "hero"
+  },
+  {
+    "file": "/media/freepik/confetti-crowd.mp4",
+    "poster": "/media/freepik/confetti-crowd.jpg",
+    "freepik_id": 9916348,
+    "title": "Crowd Cheering at Concert with Confetti Falling",
+    "use": "background"
+  },
+  {
+    "file": "/media/freepik/fireworks-crowd.mp4",
+    "poster": "/media/freepik/fireworks-crowd.jpg",
+    "freepik_id": 7468402,
+    "title": "Low-angle video capturing vibrant red fireworks exploding in the night sky above a cheering crowd",
+    "use": "background"
+  },
+  {
+    "file": "/media/freepik/sunset-crowd-aerial.mp4",
+    "poster": "/media/freepik/sunset-crowd-aerial.jpg",
+    "freepik_id": 7103525,
+    "title": "Aerial video of a vibrant concert crowd at sunset, capturing the stage and lively atmosphere",
+    "use": "card"
+  },
+  {
+    "file": "/media/freepik/friends-confetti-sunset.mp4",
+    "poster": "/media/freepik/friends-confetti-sunset.jpg",
+    "freepik_id": 8236776,
+    "title": "Joyful Crowd Celebrating at Sunset Music Festival with Confetti",
+    "use": "card"
+  },
+  {
+    "file": "/media/freepik/main-stage-night.mp4",
+    "poster": "/media/freepik/main-stage-night.jpg",
+    "freepik_id": 7535378,
+    "title": "Vibrant concert video from a low angle, capturing colorful stage lights and energetic performers",
+    "use": "card"
+  },
+  {
+    "file": "/media/freepik/hands-up.mp4",
+    "poster": "/media/freepik/hands-up.jpg",
+    "freepik_id": 9718263,
+    "title": "Excited Crowd Dancing and Holding Up Smartphones at Night Concert",
+    "use": "card"
+  }
+]

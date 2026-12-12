@@ -1,0 +1,24 @@
+import { OfflineProvider } from "@/components/offline-provider";
+import { TabBar } from "@/components/tab-bar";
+import { getParticipant } from "@/lib/session";
+
+export const dynamic = "force-dynamic";
+// AI calls (quick check, tips, crew ideas) run inside server actions on these pages.
+export const maxDuration = 60;
+
+// Phone frame: full screen on a phone, a centred device on a laptop (for the pitch).
+export default async function AppLayout({ children }: LayoutProps<"/app">) {
+  const me = await getParticipant();
+  return (
+    <div className="min-h-dvh bg-black sm:py-6">
+      <div className="grain relative mx-auto flex min-h-dvh w-full max-w-[430px] flex-col bg-bg sm:h-[880px] sm:min-h-0 sm:overflow-hidden sm:rounded-[44px] sm:shadow-[0_0_0_1px_rgb(255_255_255/0.1),0_40px_120px_-30px_rgb(0_255_0/0.25)]">
+        <OfflineProvider tracking={Boolean(me?.tracking)} signedIn={Boolean(me)}>
+          <main id="app-scroll" className="no-scrollbar flex-1 overflow-y-auto pb-28">
+            {children}
+          </main>
+          <TabBar />
+        </OfflineProvider>
+      </div>
+    </div>
+  );
+}

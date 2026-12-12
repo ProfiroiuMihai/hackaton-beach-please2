@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+/* Beach, Please! look, taken from the festival app and beach-please.ro:
+   near-black surfaces, neon green (#0f0) for actions, magenta for highlights,
+   condensed uppercase headlines (Anton stands in for their licensed display face),
+   Montserrat for everything else. */
+:root {
+  --bg: #050505;
+  --surface: #0c0d0c;
+  --surface-2: #161816;
+  --surface-3: #232523;
+  --line: rgb(255 255 255 / 0.09);
+  --edge: rgb(255 255 255 / 0.09);
+  --edge-2: rgb(255 255 255 / 0.14);
+  --text: #ffffff;
+  --muted: rgb(255 255 255 / 0.62);
+  --brand: #00ff00;
+  --brand-2: #e24cf8;
+  --ok: #3dff3d;
+  --bad: #ff453a;
+  --wait: #ffc94d;
+  --material: rgb(14 16 14 / 0.78);
+  --depth: inset 0 1px 0 rgb(255 255 255 / 0.13), inset 0 -1px 0 rgb(0 0 0 / 0.5), inset 0 0 0 1px rgb(255 255 255 / 0.08),
+    0 1px 2px rgb(0 0 0 / 0.55), 0 18px 40px -22px rgb(0 0 0 / 0.9);
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-2: var(--brand-2);
+  --color-ok: var(--ok);
+  --color-bad: var(--bad);
+  --color-wait: var(--wait);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+body {
+  font-family: var(--font-body), -apple-system, "Helvetica Neue", Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Condensed poster headline: "TICKETS", "LINE-UP", artist names. */
+.font-display {
+  font-family: var(--font-display), Impact, "Arial Narrow", sans-serif;
+  font-weight: 400;
+  font-synthesis: none;
+  text-transform: uppercase;
+  letter-spacing: 0.005em;
+  line-height: 0.95;
+}
+
+/* Wide heavy caps: "ANNOUNCEMENTS", "GET TICKETS", ticker text. */
+.font-heavy {
+  font-family: var(--font-body), sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+.caps {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+/* Raised card with a hairline edge, like the app's announcement and ticket cards. */
+.card {
+  background: var(--surface);
+  box-shadow: var(--depth);
+}
+
+/* Neon primary button glow ("GET TICKETS"). */
+.glow {
+  box-shadow: inset 0 1px rgb(255 255 255 / 0.5), inset 0 -1px rgb(0 0 0 / 0.18), 0 10px 26px -10px rgb(0 255 0 / 0.7);
+}
+
+/* Dark raised secondary button ("CHECK IN", "TOP UP"). */
+.btn-quiet {
+  background: linear-gradient(rgb(255 255 255 / 0.1), rgb(255 255 255 / 0.03) 55%, rgb(0 0 0 / 0.08)), #191b19;
+  box-shadow: inset 0 1px rgb(255 255 255 / 0.14), inset 0 -1px rgb(0 0 0 / 0.45), inset 0 0 0 1px rgb(255 255 255 / 0.08),
+    0 1px 2px rgb(0 0 0 / 0.55), 0 10px 22px -12px rgb(0 0 0 / 0.9);
+}
+
+/* Frosted bar for the floating tab bar and top nav. */
+.glass {
+  background: var(--material);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  box-shadow: inset 0 0 0 1px var(--edge-2), 0 24px 48px -16px rgb(0 0 0 / 0.8);
+}
+
+/* Poster gradient used for highlight cards (the app's purple/magenta posters). */
+.sunset {
+  background: linear-gradient(155deg, #e24cf8 0%, #7a1cff 52%, #2a0a8c 100%);
+  color: #fff;
+}
+
+.grain::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  background: url(/media/bp/grain.webp) 0 0 / 128px 128px repeat;
+  opacity: 0.06;
+}
+
+/* Green announcement ticker at the top of Home. */
+.ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker 28s linear infinite;
+}
+@keyframes ticker {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.08), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom), 0.5rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker {
+    animation: none;
+  }
+}
