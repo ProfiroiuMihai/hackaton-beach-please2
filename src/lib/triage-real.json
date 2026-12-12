@@ -1,0 +1,1061 @@
+{
+ "model": "anthropic/claude-haiku-5.5",
+ "at": "2026-12-11T22:14:05.332Z",
+ "avgMs": 7077,
+ "avgInputTokens": 2654,
+ "avgOutputTokens": 802,
+ "reads": {
+  "seed/ac0e3bc5-cce7-475d-b29a-e3c9e1f9341a.mp4": {
+   "scene": "Un grup de tineri aleargă pe malul mării spre apă, în lumina apusului, stropind apa în timp ce soarele coboară în spatele lor.",
+   "frames": [
+    "Un băiat fără tricou aleargă în prim-plan, cu alți trei în spate, lumina caldă de apus și valul pe fundal.",
+    "Băiatul din prim-plan aleargă spre dreapta cadrului, fete și băieți în urmă, apă stropită în jurul picioarelor.",
+    "Patru tineri aleargă spre cameră prin apă, stropi mari, soarele jos și lumină aurie pe toți."
+   ],
+   "tags": [
+    "plajă",
+    "apus",
+    "grup de prieteni",
+    "alergat",
+    "apă stropită",
+    "vară",
+    "lumină aurie"
+   ],
+   "people": 4,
+   "elements": [
+    {
+     "name": "Apusul pe mare",
+     "found": true,
+     "frame": 3,
+     "note": "Soarele coboară în spatele grupului, cerul e luminos și auriu, dar apusul nu e clar vizibil în cadru."
+    },
+    {
+     "name": "Gașca în cadru (3+ oameni)",
+     "found": true,
+     "frame": 3,
+     "note": "Patru tineri alergând împreună în cadrul final."
+    },
+    {
+     "name": "Brățara sau steagul Orange",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede nicio brățară sau steag portocaliu; un tânăr ține ceva roșu în mână, dar nu e brandul."
+    },
+    {
+     "name": "Fețe luminate de apus",
+     "found": false,
+     "frame": null,
+     "note": "Fețele sunt aproape toate întoarse sau în umbră, nu sunt luminate frontal de apus."
+    }
+   ],
+   "risks": [
+    {
+     "label": "Scena în prim-plan (artist sau scenă)",
+     "blocker": false
+    },
+    {
+     "label": "Străin în prim-plan",
+     "blocker": false
+    }
+   ],
+   "quality": {
+    "light": 8,
+    "sharpness": 6,
+    "framing": 5
+   },
+   "hook": "Cadrul 3, cu cei patru alergând spre cameră prin apă și soarele jos, e cel mai bun pentru primele 2 secunde.",
+   "use": "Un reel vertical de energie de vară pentru public tânăr, util ca fundal pentru campania Orange doar dacă se adaugă ulterior brățara sau steagul.",
+   "score": 35
+  },
+  "seed/b0acecc7-3e12-452e-9a59-aecbe9722a16.mp4": {
+   "scene": "Două persoane stau pe stânci în fața mării la apus, ținându-se de mână, cu siluete întunecate în contră-lumină.",
+   "frames": [
+    "Două siluete stau pe stânci cu spatele la cameră, cu soarele jos între ele și marea în fața lor.",
+    "Cele două persoane își țin mâna, una întinde brațul spre zare, o pasăre zboară sus pe cer.",
+    "Cele două persoane ridică brațele în aer, privind spre mare, cu soarele în spatele lor."
+   ],
+   "tags": [
+    "apus pe mare",
+    "golden hour",
+    "două persoane",
+    "siluete",
+    "stânci",
+    "vară",
+    "contra-lumină"
+   ],
+   "people": 2,
+   "elements": [
+    {
+     "name": "Apusul pe mare",
+     "found": true,
+     "frame": 1,
+     "note": "Apusul și marea sunt clar vizibile, cadru frumos vertical."
+    },
+    {
+     "name": "Gașca în cadru (3+ oameni)",
+     "found": false,
+     "frame": null,
+     "note": "Sunt doar două persoane, nu o gașcă de 3 sau mai mulți."
+    },
+    {
+     "name": "Brățara sau steagul Orange",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede nicio brățară sau steag portocaliu, nici logo Orange."
+    },
+    {
+     "name": "Fețe luminate de apus",
+     "found": false,
+     "frame": null,
+     "note": "Persoanele sunt siluete cu spatele la cameră, fețele nu se văd."
+    }
+   ],
+   "risks": [],
+   "quality": {
+    "light": 8,
+    "sharpness": 7,
+    "framing": 7
+   },
+   "hook": "Cadrul 3, cu brațele ridicate spre cer și soarele în spate, ca deschidere în primele 2 secunde.",
+   "use": "Clip de atmosferă pentru Instagram sau TikTok despre prietenie și vară, dar fără brandul Orange nu poate fi postat ca dare.",
+   "score": 35
+  },
+  "seed/499e3d9f-6a1b-467a-92f4-8d0273057558.mp4": {
+   "scene": "Un grup de prieteni dansează pe plaja cu valuri mici la apus, ținând artificii în mâini, în timp ce pe fundal se văd stânci și case pe deal.",
+   "frames": [
+    "Trei fete cu artificii ridicate în aer, râzând, pe malul apei, cu o fată în prim-plan dreapta zâmbind larg",
+    "Două fete dansează prin apă, una cu braţele ridicate, cealaltă cu artificiu în mână, pe fundal stânci",
+    "Spatele unei fete cu panglică roșie în păr și artificii ridicate, alte persoane lateral, apă și ceață de lumină"
+   ],
+   "tags": [
+    "plajă",
+    "apus",
+    "grup de prieteni",
+    "artificii",
+    "dans",
+    "seară",
+    "fețe luminate"
+   ],
+   "people": 5,
+   "elements": [
+    {
+     "name": "Apusul pe mare",
+     "found": false,
+     "frame": null,
+     "note": "Cerul e luminat slab, dar nu se vede apusul pe mare; fundalul e stâncă și case."
+    },
+    {
+     "name": "Gașca în cadru (3+ oameni)",
+     "found": true,
+     "frame": 1,
+     "note": "Sunt cel puțin trei persoane clar în cadru, în cadrul 1 și 2."
+    },
+    {
+     "name": "Brățara sau steagul Orange",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede nicio brățară sau steag portocaliu; artificiile sunt singurele obiecte evidente."
+    },
+    {
+     "name": "Fețe luminate de apus",
+     "found": true,
+     "frame": 1,
+     "note": "Fețele sunt vizibile și zâmbitoare, luminate din lumina slabă a serii."
+    }
+   ],
+   "risks": [
+    {
+     "label": "Persoană în prim-plan (fata din dreapta, cadrul 1)",
+     "blocker": false
+    },
+    {
+     "label": "Artist sau scenă în prim-plan",
+     "blocker": false
+    }
+   ],
+   "quality": {
+    "light": 5,
+    "sharpness": 6,
+    "framing": 5
+   },
+   "hook": "Cadrul 1 în primele 2 secunde, cu cele trei fete ridicând artificiile și râzând în fața apei.",
+   "use": "Reel vertical scurt pentru public tânăr de vară, ca atmosferă de grup la apus, dar fără elementele Orange nu poate fi folosit ca postare a brandului.",
+   "score": 35
+  },
+  "seed/2a08a562-be25-42ed-ab37-38715e4addb2.mp4": {
+   "scene": "Un grup de tineri pe plajă, la apus, cu o fată cățărată pe umerii unui bărbat, în timp ce alți doi privesc și ridică brațele spre cer.",
+   "frames": [
+    "Fata pe umerii bărbatului, brațele ridicate, marea și cerul portocaliu în spate, două persoane în dreapta.",
+    "Fata cu o minge ridicată deasupra capului, bărbatul cu barbă în profil, o fată în dreapta cu fața spre mare.",
+    "Fata în siluetă cu brațele întinse și baloane colorate, cerul gradat și marea în fundal."
+   ],
+   "tags": [
+    "plajă",
+    "apus",
+    "grup de prieteni",
+    "siluete",
+    "bucurie",
+    "vară",
+    "mare"
+   ],
+   "people": 5,
+   "elements": [
+    {
+     "name": "Apusul pe mare",
+     "found": true,
+     "frame": 1,
+     "note": "Marea și cerul portocaliu se văd clar în primele două cadre, apusul e vizibil dar cadrul e vertical și mai mult cer decât soare."
+    },
+    {
+     "name": "Gașca în cadru (3+ oameni)",
+     "found": true,
+     "frame": 1,
+     "note": "Se văd cel puțin 3 persoane în primul cadru, dar gașca e tăiată de margini și în ultimul cadru rămâne una singură."
+    },
+    {
+     "name": "Brățara sau steagul Orange",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede nicio brățară sau steag Orange; baloanele colorate nu au logo recunoscut."
+    },
+    {
+     "name": "Fețe luminate de apus",
+     "found": true,
+     "frame": 2,
+     "note": "Bărbatul și fata din dreapta sunt luminați parțial de apus, dar fețele sunt în mare parte în umbră."
+    }
+   ],
+   "risks": [
+    {
+     "label": "Artist sau scenă în prim-plan",
+     "blocker": false
+    },
+    {
+     "label": "Străin în prim-plan",
+     "blocker": false
+    }
+   ],
+   "quality": {
+    "light": 7,
+    "sharpness": 6,
+    "framing": 4
+   },
+   "hook": "Cadrul 1 în primele 2 secunde: fata ridicată pe umerii bărbatului cu brațele întinse spre apus, care dă energie și arată gașca.",
+   "use": "Reel vertical de 10 secunde pentru audiența de lifestyle și vară, cu adăugarea unei brățări sau a unui steag Orange în montaj, dacă sponsorul le poate filma separat.",
+   "score": 45
+  },
+  "seed/016a3807-b949-4a6e-94fd-501d6678d0af.mp4": {
+   "scene": "Trei tineri stau pe o pătură colorată pe plajă și privesc apusul pe mare, cu soarele coborând peste apă.",
+   "frames": [
+    "Doi bărbați și o femeie cu spatele la cameră stau pe pătură, în fața apusului portocaliu-violet peste mare.",
+    "Grupul stă cu spatele, cerul e violet, iar soarele abia se vede la orizont în dreapta.",
+    "Cadrul cu cerul galben-auriu și soarele mic la orizont; grupul e în continuare cu spatele la cameră."
+   ],
+   "tags": [
+    "plajă",
+    "apus",
+    "golden hour",
+    "grup de prieteni",
+    "pătură colorată",
+    "mare",
+    "vară"
+   ],
+   "people": 3,
+   "elements": [
+    {
+     "name": "Apusul pe mare",
+     "found": true,
+     "frame": 3,
+     "note": "Apusul se vede clar, cel mai bine în cadrul 3, cu reflexia soarelui pe apă."
+    },
+    {
+     "name": "Gașca în cadru (3+ oameni)",
+     "found": true,
+     "frame": 1,
+     "note": "Trei persoane în cadru, dar toate cu spatele la cameră."
+    },
+    {
+     "name": "Brățara sau steagul Orange",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede nicio brățară sau steag Orange; există doar o pătură colorată și un obiect albastru în marginea cadrului."
+    },
+    {
+     "name": "Fețe luminate de apus",
+     "found": false,
+     "frame": null,
+     "note": "Nu se văd fețele, toți stau cu spatele la cameră."
+    }
+   ],
+   "risks": [
+    {
+     "label": "Scena în prim-plan",
+     "blocker": false
+    }
+   ],
+   "quality": {
+    "light": 8,
+    "sharpness": 7,
+    "framing": 6
+   },
+   "hook": "Cadrul 3 din față, cu cerul auriu și soarele la orizont, ca primă imagine a reel-ului, cu grupul în umbră în fața apusului.",
+   "use": "Poate fi folosit ca fundal de atmosferă pentru un reel de vară despre apus și prietenie, dar nu îndeplinește dare-ul Orange fără brățara sau steagul brandului.",
+   "score": 48
+  },
+  "seed/223de093-4e1a-48be-bf4e-7ecafeea0f69.mp4": {
+   "scene": "Un grup de patru tineri se joacă pe plajă, unde doi dintre ei cară în spate pe ceilalți, iar în fundal se văd valurile mării.",
+   "frames": [
+    "Cadru 1: Doi tineri se țin unul pe celălalt în spate pe plajă, o tânără cu cercei roz zâmbește larg, iar o fată cu părul creț râde în fundal.",
+    "Cadru 2: Bărbatul din stânga râde cu gura deschisă, în timp ce cel cu tricou mov și fata în pulover galben sunt în prim-plan, cu valurile în spate.",
+    "Cadru 3: Fata în pulover galben cară în spate un tânăr în tricou mov, cu marea turcoaz în dreapta și nisipul în prim-plan, cadrul fiind filmat din lateral."
+   ],
+   "tags": [
+    "plajă",
+    "zi însorită",
+    "prieteni",
+    "cărat în spate",
+    "ocean",
+    "veselie",
+    "grup tineri"
+   ],
+   "people": 4,
+   "elements": [
+    {
+     "name": "Două perechi în cursă",
+     "found": false,
+     "frame": null,
+     "note": "Se vede o singură pereche clar care cară; nu există două perechi care aleargă în cursă, cadrele arată mai degrabă o joacă de grup."
+    },
+    {
+     "name": "Cineva cărat în spate",
+     "found": true,
+     "frame": 3,
+     "note": "În cadrul 3 o tânără cară în spate un tânăr, foarte clar."
+    },
+    {
+     "name": "Plaja și apa în cadru",
+     "found": true,
+     "frame": 2,
+     "note": "Valurile și marea apar în toate cadrele, în special în cadrul 2 și 3."
+    }
+   ],
+   "risks": [],
+   "quality": {
+    "light": 8,
+    "sharpness": 7,
+    "framing": 6
+   },
+   "hook": "Cadrul 3 în primele 2 secunde: fata în pulover galben care cară pe spate un tânăr, cu marea în fundal, mișcare și râsete.",
+   "use": "Reel vertical de 10-15 secunde pentru tineri 18-30 de ani, cu accent pe joacă și vară, dar nu se potrivește direct dare-ului de cursă cu două perechi.",
+   "score": 55
+  },
+  "seed/12a7eaf4-c01e-4a47-8164-d30b496692f8.mp4": {
+   "scene": "Un grup de prieteni se dansează și se joacă pe plajă în apusul soarelui, cu marea în spate, într-o atmosferă caldă și veselă.",
+   "frames": [
+    "O tânără zâmbitoare, în top alb, întinde brațul spre mare, cu soarele strălucind în spatele ei.",
+    "Un grup de tineri, cu spatele la cameră, dansează în lumina aurie a apusului, cu o fată cu părul roșu în centru.",
+    "Trei-patru persoane se țin de mâini și se rotesc pe nisip, o fată în rochie galbenă dansează în fața mării la apus."
+   ],
+   "tags": [
+    "plajă",
+    "apus",
+    "golden hour",
+    "grup de prieteni",
+    "dans",
+    "vară",
+    "mare"
+   ],
+   "people": 7,
+   "elements": [
+    {
+     "name": "Apusul pe mare",
+     "found": true,
+     "frame": 1,
+     "note": "Soarele coboară în spatele grupului, cu lumină caldă peste mare; apusul se vede bine în primele două cadre."
+    },
+    {
+     "name": "Gașca în cadru (3+ oameni)",
+     "found": true,
+     "frame": 3,
+     "note": "Sunt cel puțin patru-cinci persoane în cadrele 2 și 3, dansând împreună."
+    },
+    {
+     "name": "Brățara sau steagul Orange",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede nicio brățară sau steag portocaliu; există doar o accesorie ceva mai închisă la un braț, fără logo recunoscut."
+    },
+    {
+     "name": "Fețe luminate de apus",
+     "found": true,
+     "frame": 1,
+     "note": "Fața tinerei din primul cadru e luminată de apus și zâmbește; în cadrul 3 fețele sunt parțial ascunse."
+    }
+   ],
+   "risks": [
+    {
+     "label": "Străini în prim-plan",
+     "blocker": false
+    },
+    {
+     "label": "Scena în prim-plan (artist pe scenă)",
+     "blocker": false
+    }
+   ],
+   "quality": {
+    "light": 9,
+    "sharpness": 6,
+    "framing": 5
+   },
+   "hook": "Primele 2 secunde din cadrul 1: fata zâmbitoare cu brațul întins spre mare, în contralumină cu soarele apus.",
+   "use": "Reel vertical de vară pentru public tânăr, care arată atmosfera de golden hour; nu se poate posta ca dare Orange fără brățară sau steag vizibil, deci e bun doar ca material de atmosferă.",
+   "score": 45
+  },
+  "seed/a9a9f180-b77a-44dd-98de-f822862f5e2d.mp4": {
+   "scene": "Pe o plajă, un grup de tineri adulți se joacă: o femeie cu păr creț este cărată în spate de un bărbat în tricou cu dungi, iar în stânga apare un alt bărbat cu cămașă albastru deschis care o poartă pe o altă tânără, toți râzând, cu marea în fundal.",
+   "frames": [
+    "Cadru 1: bărbatul în tricou cu dungi duce în spate o femeie care zâmbește larg, lângă o persoană în prim-plan în stânga, cu marea în spate.",
+    "Cadru 2: doi bărbați și două femei râd; una cară pe alta în spate, în prim-plan, cu apa și cerul deschis în fundal.",
+    "Cadru 3: femeia cu păr creț râde cu gura deschisă, părul zburând, cărată de bărbatul în cămașă albastră, cu bărbatul cu dungi în dreapta."
+   ],
+   "tags": [
+    "plajă",
+    "după-amiază",
+    "prietenie",
+    "râs",
+    "joacă în grup",
+    "mare în fundal",
+    "cărat în spate"
+   ],
+   "people": 4,
+   "elements": [
+    {
+     "name": "Două perechi în cursă",
+     "found": true,
+     "frame": 2,
+     "note": "Se văd două perechi, dar nu sunt clar în cursă: nu se vede linia de start sau alergarea spre apă, doar cărăndu-se pe plajă."
+    },
+    {
+     "name": "Cineva cărat în spate",
+     "found": true,
+     "frame": 3,
+     "note": "Femeia cu păr creț este cărată în spate în cadrele 1–3, foarte clar."
+    },
+    {
+     "name": "Plaja și apa în cadru",
+     "found": true,
+     "frame": 2,
+     "note": "Plaja și marea apar în fundal, dar apa e puțin vizibilă, mai ales în cadrele 1 și 3."
+    }
+   ],
+   "risks": [
+    {
+     "label": "Persoane în prim-plan fără acord de publicare",
+     "blocker": false
+    }
+   ],
+   "quality": {
+    "light": 7,
+    "sharpness": 7,
+    "framing": 5
+   },
+   "hook": "Cadrul 3, femeia cu păr creț care râde cu părul zburând, cărată în spate, e cel mai bun moment pentru primele 2 secunde.",
+   "use": "Reel vertical de 10–15 secunde pentru o audiență tânără, cu accent pe râs și energie, dar clipul nu arată o cursă clară, deci e mai potrivit ca fundal de joacă decât ca dovadă a dare-ului.",
+   "score": 45
+  },
+  "seed/c55832c5-1880-4624-a234-46d81518a832.mp4": {
+   "scene": "Un grup de prietene se îmbrățișează strâns și zâmbesc în lumina caldă de apus, probabil la un festival pe plajă.",
+   "frames": [
+    "Cadru 1: Două femei în prim-plan, zâmbind larg, lumină caldă din spate, un grup vag în fundal.",
+    "Cadru 2: Femeia cu părul blond și cea cu părul negru zâmbesc aproape de cameră, restul grupului tăiat de cadru în partea de sus.",
+    "Cadru 3: Grupul strâns, fețe luminate de soare, zâmbete deschise, lumină laterală puternică, fără apus vizibil."
+   ],
+   "tags": [
+    "apus cald",
+    "grup de prietene",
+    "îmbrățișare",
+    "zâmbete",
+    "lumină de aur",
+    "festival pe plajă",
+    "emoție bună"
+   ],
+   "people": 4,
+   "elements": [
+    {
+     "name": "Apusul pe mare",
+     "found": false,
+     "frame": null,
+     "note": "Se vede doar lumina caldă de apus, nu marea sau orizontul apusului."
+    },
+    {
+     "name": "Gașca în cadru (3+ oameni)",
+     "found": true,
+     "frame": 1,
+     "note": "Patru persoane vizibile, strâns împreună, dar una e tăiată parțial."
+    },
+    {
+     "name": "Brățara sau steagul Orange",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede niciun obiect portocaliu cu logo Orange; doar hainele portocalii ale unei persoane, care nu sunt brandul."
+    },
+    {
+     "name": "Fețe luminate de apus",
+     "found": true,
+     "frame": 2,
+     "note": "Fețele sunt luminate cald de lumina din spate, zâmbete clare."
+    }
+   ],
+   "risks": [
+    {
+     "label": "Fața unui străin în prim-plan",
+     "blocker": false
+    },
+    {
+     "label": "Lipsă brățară sau steag Orange",
+     "blocker": false
+    }
+   ],
+   "quality": {
+    "light": 8,
+    "sharpness": 7,
+    "framing": 6
+   },
+   "hook": "Primele 2 secunde din cadrul 2, cu cele două femei zâmbind aproape de cameră în lumina de apus.",
+   "use": "Bun pentru un reel emoțional despre prietenie la festival, dar fără brățara sau steagul Orange nu e potrivit pentru postarea sponsorului; poate fi folosit pentru un format de tip vibe pentru public.",
+   "score": 45
+  },
+  "seed/69a2d7a2-325f-423d-bbc7-071b501a9782.mp4": {
+   "scene": "Doi prieteni și o prietenă în costume de baie ridică băuturi colorate pe plajă, în lumina apusului, într-un cadru de festival, iar unul dintre ei face un selfie cu camera pe trepied.",
+   "frames": [
+    "Două fete în costume de baie ridică pahare galbene în formă de ananas, zâmbind spre cameră, cu soarele în spate.",
+    "Una dintre fete ține camera de acțiune pe un selfie stick, cealaltă ține un pahar roz-verde, cu soarele în fundal.",
+    "Un băiat cu șort roșu și o fată cu pahar roz-verde stau aproape, privind în lateral, lumina apusului în cadru."
+   ],
+   "tags": [
+    "plajă",
+    "apus",
+    "festival de vară",
+    "prieteni",
+    "costume de baie",
+    "băuturi colorate",
+    "lumină caldă"
+   ],
+   "people": 5,
+   "elements": [
+    {
+     "name": "Doză sau sticlă Coca-Cola",
+     "found": false,
+     "frame": null,
+     "note": "Băuturile sunt în pahare colorate fără ambalaj sau logo Coca-Cola recunoscut."
+    },
+    {
+     "name": "Logo-ul spre cameră",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede niciun logo Coca-Cola; camera de acțiune nu arată brandul."
+    },
+    {
+     "name": "Ciocnit între prieteni",
+     "found": false,
+     "frame": null,
+     "note": "Băuturile sunt ținute, dar nu se vede un gest clar de ciocnire."
+    },
+    {
+     "name": "Filmat cu încetinitorul",
+     "found": false,
+     "frame": null,
+     "note": "Nu se poate determina din cadre statice că e filmat cu încetinitorul."
+    }
+   ],
+   "risks": [
+    {
+     "label": "Străini în prim-plan",
+     "blocker": false
+    },
+    {
+     "label": "Persoană tăiată în colțul din dreapta sus",
+     "blocker": false
+    }
+   ],
+   "quality": {
+    "light": 8,
+    "sharpness": 6,
+    "framing": 5
+   },
+   "hook": "Cadrul 2, cu camera pe selfie stick și cele două fete zâmbind, dar doar dacă apare un logo Coca-Cola, care lipsește.",
+   "use": "Potrivit pentru un reel de vară despre prietenii pe plajă, pentru publicul tânăr, ca material de atmosferă, nu pentru dare-ul Coca-Cola.",
+   "score": 28
+  },
+  "seed/d202c688-99f5-4633-a27b-2370d65f6702.mp4": {
+   "scene": "Un grup de tineri adulți se joacă pe plajă, unul dintre ei cară pe altcineva în spate, pe fundalul mării și al nisipului, într-un moment vesel și relaxat.",
+   "frames": [
+    "Cadru 1: Un bărbat în cămașă portocalie cară pe spate o femeie cu păr creț și ochelari de soare albaștri, lângă o persoană în alb, pe plajă, cu marea în fundal.",
+    "Cadru 2: Trei persoane în prim-plan, una cărată în spate de un bărbat cu pălărie albă, alături de un bărbat cu șapcă și ochelari de soare, toți râzând; marea nu se vede clar.",
+    "Cadru 3: Femeia cu ochelari albaștri râde și întinde brațul, purtată de bărbatul cu ochelari albi-portocalii; marea și nisipul sunt bine vizibile în dreapta."
+   ],
+   "tags": [
+    "plajă",
+    "zi însorită",
+    "prietenie",
+    "joacă",
+    "grup tineri",
+    "cărat în spate",
+    "mare"
+   ],
+   "people": 5,
+   "elements": [
+    {
+     "name": "Două perechi în cursă",
+     "found": false,
+     "frame": null,
+     "note": "Se văd mai mulți oameni, dar nu se vede clar o cursă între două perechi; nu există un start sau o întrecere vizibilă."
+    },
+    {
+     "name": "Cineva cărat în spate",
+     "found": true,
+     "frame": 1,
+     "note": "În cadrul 1 și 3 se vede clar o persoană purtată în spate, cu brațele pe umerii purtătorului."
+    },
+    {
+     "name": "Plaja și apa în cadru",
+     "found": true,
+     "frame": 3,
+     "note": "Nisip, mare turcoaz și cer senin se văd bine în cadrul 3 și parțial în cadrul 1."
+    }
+   ],
+   "risks": [],
+   "quality": {
+    "light": 8,
+    "sharpness": 7,
+    "framing": 5
+   },
+   "hook": "Cadrul 2, cu cei trei râzând în prim-plan, pentru primele 2 secunde ale reel-ului, pentru energia veselă.",
+   "use": "Reel vertical de energie pentru tineri 18-30 de ani, cu accent pe joacă și prietenie, dar nu se potrivește cursei din dare, deoarece nu apare clar competiția între două perechi și clipul e filmat vertical, nu din lateral.",
+   "score": 45
+  },
+  "seed/c57ec679-23d2-47ae-8983-03328177adae.mp4": {
+   "scene": "Un bărbat cu tricou alb și ochelari roșii îi cară în spate pe o femeie pe plajă, cu marea și valurile în fundal, într-un moment de joacă la apus.",
+   "frames": [
+    "Bărbatul în tricou alb o cară pe femeia în top cu dungi, pe nisip, cu valurile în dreapta.",
+    "Femeia cu fular roșu în păr zâmbește larg, cu ochelarii bărbatului în prim-plan și marea în spate.",
+    "Cuplul râde mai aproape, femeia își acoperă ochii cu mâna, cadrul e îngust și plin de cer albastru."
+   ],
+   "tags": [
+    "plajă",
+    "apus",
+    "cuplu",
+    "cărat în spate",
+    "joacă",
+    "mare"
+   ],
+   "people": 2,
+   "elements": [
+    {
+     "name": "Două perechi în cursă",
+     "found": false,
+     "frame": null,
+     "note": "Se vede o singură pereche; nu există a doua pereche în cadru."
+    },
+    {
+     "name": "Cineva cărat în spate",
+     "found": true,
+     "frame": 1,
+     "note": "Femeia este cărată în spate de bărbat în cadrul 1 și 3, foarte clar."
+    },
+    {
+     "name": "Plaja și apa în cadru",
+     "found": true,
+     "frame": 1,
+     "note": "Nisipul, valurile și marea apar în cadrul 1 și în fundalul celorlalte cadre."
+    }
+   ],
+   "risks": [
+    {
+     "label": "Lipsește a doua pereche din cursă",
+     "blocker": true
+    }
+   ],
+   "quality": {
+    "light": 8,
+    "sharpness": 7,
+    "framing": 5
+   },
+   "hook": "Cadrul 2, cu femeia râzând larg și părul fluturând peste ocean, se potrivește cel mai bine pentru primele 2 secunde.",
+   "use": "Reel vertical scurt de energie și vară pentru public larg, dar nu poate fi postat ca material pentru dare-ul „Cursa în spate” până nu apare a doua pereche.",
+   "score": 45
+  },
+  "seed/8967a1b1-ed78-48a6-b82a-68ed8351cf25.mp4": {
+   "scene": "Doi oameni stau pe scaune de camping într-un loc cu iarbă și frunze uscate și ciocnesc două sticle metalice reutilizabile, de culoare verde-pal și gri.",
+   "frames": [
+    "Un bărbat ține o sticlă metalică verde-pal, lângă un scaun de camping albastru, cu frunze uscate în fundal.",
+    "Două sticle metalice, una verde-pal și una gri, sunt ciocnite între două mâini, în fața unui fundal estompat cu iarbă.",
+    "Un braț în cămașă în carouri stă pe brațul scaunului, cu mâna pe genunchi, fără nicio sticlă sau logo vizibil."
+   ],
+   "tags": [
+    "camping",
+    "natură",
+    "prieteni",
+    "sticle metalice",
+    "toamnă",
+    "zi însorită",
+    "scaune de camping"
+   ],
+   "people": 2,
+   "elements": [
+    {
+     "name": "Doză sau sticlă Coca-Cola",
+     "found": false,
+     "frame": null,
+     "note": "Sticlele sunt metalice, de culori pastel, fără ambalaj Coca-Cola recunoscut."
+    },
+    {
+     "name": "Logo-ul spre cameră",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede niciun logo Coca-Cola; sticlele sunt fără marcaj vizibil."
+    },
+    {
+     "name": "Ciocnit între prieteni",
+     "found": true,
+     "frame": 2,
+     "note": "Cadrul 2 arată clar două sticle ciocnite între două persoane."
+    },
+    {
+     "name": "Filmat cu încetinitorul",
+     "found": false,
+     "frame": null,
+     "note": "Nu se poate stabili din cadre statice că filmarea e cu încetinitorul."
+    }
+   ],
+   "risks": [],
+   "quality": {
+    "light": 8,
+    "sharpness": 7,
+    "framing": 5
+   },
+   "hook": "Cadrul 2, cu cele două sticle ciocnite în lumină, ca început de reel; dar nu e materialul Coca-Cola cerut.",
+   "use": "Poate fi folosit ca video de lifestyle pentru camping și prietenie, pentru o campanie de băuturi reutilizabile, nu pentru Coca-Cola.",
+   "score": 18
+  },
+  "seed/e3f71f95-dd89-40dd-ae53-5a5fc9150b5b.mp4": {
+   "scene": "Patru persoane aleargă spre mare pe o plajă însorită, filmate din spate, fără ca cineva să fie cărat în spate.",
+   "frames": [
+    "Trei persoane (doi bărbați, o femeie) aleargă spre mare, cu brațele ridicate; o a patra persoană e tăiată la marginea dreaptă.",
+    "Bărbatul din dreapta sare cu brațele în sus, femeia din mijloc e cu spatele; marea și valurile sunt vizibile.",
+    "Doi bărbați și femeia sar pe plajă, cu un bărbat în aer în dreapta; o persoană e tăiată la marginea din dreapta."
+   ],
+   "tags": [
+    "plajă",
+    "mare",
+    "zi însorită",
+    "grup de prieteni",
+    "energie",
+    "filmat din spate",
+    "vară"
+   ],
+   "people": 4,
+   "elements": [
+    {
+     "name": "Două perechi în cursă",
+     "found": false,
+     "frame": null,
+     "note": "Se vede un grup care aleargă, nu două perechi; nu se distinge nicio pereche care cară pe cineva."
+    },
+    {
+     "name": "Cineva cărat în spate",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede nimeni cărat în spate; toți aleargă pe propriile picioare."
+    },
+    {
+     "name": "Plaja și apa în cadru",
+     "found": true,
+     "frame": 1,
+     "note": "Plaja de nisip și marea cu valuri se văd clar în toate cadrele."
+    }
+   ],
+   "risks": [],
+   "quality": {
+    "light": 8,
+    "sharpness": 7,
+    "framing": 4
+   },
+   "hook": "Cadrul 2, cu bărbatul sărind cu brațele ridicate și marea în spate, e cel mai bun pentru primele 2 secunde ale unui reel.",
+   "use": "Poate fi folosit ca fundal de energie și vară pentru un reel generic despre grupuri de prieteni la mare, dar nu îndeplinește dare-ul Cursa în spate.",
+   "score": 25
+  },
+  "seed/44641a49-aeeb-4126-9c2a-df2777e8474e.mp4": {
+   "scene": "Două tinere stau întinse pe o pătură roșie pe plajă, ține în mână pahare cu suc portocaliu cu paie, râzând și discutând.",
+   "frames": [
+    "Cele două prietene stau pe pătură, una în pălărie de paie ține un pahar cu suc portocaliu, cealaltă cu ochelari de soare îi răspunde.",
+    "Femeia cu pălărie de paie râde, ține paharul cu suc, iar cealaltă își ridică mâna în timp ce vorbește.",
+    "Cele două ridică paharele cu suc spre cameră aproape de a se ciocni; nu se vede nicio doză sau sticlă Coca-Cola."
+   ],
+   "tags": [
+    "plajă",
+    "zi însorită",
+    "două persoane",
+    "suc portocaliu",
+    "prietene",
+    "pătură roșie",
+    "veselie"
+   ],
+   "people": 2,
+   "elements": [
+    {
+     "name": "Doză sau sticlă Coca-Cola",
+     "found": false,
+     "frame": null,
+     "note": "Băuturile sunt suc portocaliu în pahare, nu Coca-Cola."
+    },
+    {
+     "name": "Logo-ul spre cameră",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede niciun logo Coca-Cola."
+    },
+    {
+     "name": "Ciocnit între prieteni",
+     "found": false,
+     "frame": 3,
+     "note": "Paharele sunt ridicate aproape de a se ciocni, dar ciocnirea nu se vede clar."
+    },
+    {
+     "name": "Filmat cu încetinitorul",
+     "found": false,
+     "frame": null,
+     "note": "Nu se poate stabili din cadre statice; nu pare filmat cu încetinitorul."
+    }
+   ],
+   "risks": [],
+   "quality": {
+    "light": 8,
+    "sharpness": 7,
+    "framing": 6
+   },
+   "hook": "Cadrul 3, cu paharele ridicate spre cameră, deschide bine un reel despre o zi de plajă, dar nu pentru această dare.",
+   "use": "Potrivit pentru un reel de vară despre prietene pe plajă, pentru o postare de lifestyle a unei alte marci de băuturi sau fără brand, nu pentru Coca-Cola.",
+   "score": 12
+  },
+  "seed/8ab526af-8f0e-4632-893a-a15001646d7f.mp4": {
+   "scene": "Vedere de sus, în macro, a mai multor doze metalice aflate sub apă cu bule, fără oameni și fără ciocnire vizibilă.",
+   "frames": [
+    "Doza din centru, cu bule și reflexii pe capac, văzută de sus.",
+    "Doza din centru, cu un strop care se ridică din apă, cadru care sugerează filmare cu viteză mare.",
+    "Doza din centru, cu bule fine și capacul în lumină caldă, fără mișcare umană."
+   ],
+   "tags": [
+    "Vedere de sus",
+    "Doze metalice",
+    "Bule și stropi",
+    "Fără oameni",
+    "Macro",
+    "Ambianță rece"
+   ],
+   "people": 0,
+   "elements": [
+    {
+     "name": "Doză sau sticlă Coca-Cola",
+     "found": false,
+     "frame": null,
+     "note": "Se văd doze metalice, dar fără logo sau ambalaj recunoscut; nu pot confirma brandul."
+    },
+    {
+     "name": "Logo-ul spre cameră",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede niciun logo; capacele dozelor sunt în prim-plan, fără marcaj."
+    },
+    {
+     "name": "Ciocnit între prieteni",
+     "found": false,
+     "frame": null,
+     "note": "Nu apar oameni, mâini sau gest de ciocnire."
+    },
+    {
+     "name": "Filmat cu încetinitorul",
+     "found": true,
+     "frame": 2,
+     "note": "Stropul suspendat în aer sugerează filmare cu viteză mare; de confirmat în clipul complet."
+    }
+   ],
+   "risks": [],
+   "quality": {
+    "light": 6,
+    "sharpness": 8,
+    "framing": 6
+   },
+   "hook": "Primele 2 secunde din cadrul 2, unde stropul se ridică din doza din centru.",
+   "use": "Ar putea servi ca material de tip macro pentru un reel de răcoare, dar nu îndeplinește dare-ul fără brand vizibil și fără oameni care ciocnesc dozele; de cerut un clip cu logo spre cameră și prieteni.",
+   "score": 35
+  },
+  "seed/4bc982e1-0715-4df5-aa66-dcc55301f86f.mp4": {
+   "scene": "Trei prieteni stau împreună în aer liber, ziua, iar una dintre ele ține un pahar roz cu pai, pe care îl ridică spre cameră într-un cadru apropiat și vesel.",
+   "frames": [
+    "Doi tineri apropiați, cu pai albastru într-un pahar roz cu capac, ținut în față; fata din spate are ochii închiși și gura deschisă.",
+    "Trei oameni zâmbesc larg, paharul roz e în mâna din dreapta, iar peretele alb și ușa verde din fundal sunt vizibile.",
+    "Cadru cu cei doi din față zâmbind, paharul roz în prim-plan, fata din spate râde în fundal."
+   ],
+   "tags": [
+    "aer liber",
+    "zi însorită",
+    "trei prieteni",
+    "râsete",
+    "pahar roz",
+    "distracție în grup"
+   ],
+   "people": 3,
+   "elements": [
+    {
+     "name": "Doză sau sticlă Coca-Cola",
+     "found": false,
+     "frame": null,
+     "note": "Recipientul este un pahar verde-roz cu capac roz și pai albastru, fără logo Coca-Cola recunoscut."
+    },
+    {
+     "name": "Logo-ul spre cameră",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede niciun logo Coca-Cola."
+    },
+    {
+     "name": "Ciocnit între prieteni",
+     "found": false,
+     "frame": null,
+     "note": "Nu există gest de ciocnire; paharul este ținut, nu ciocnit."
+    },
+    {
+     "name": "Filmat cu încetinitorul",
+     "found": false,
+     "frame": null,
+     "note": "Nu se poate verifica din cadre statice; nimic nu indică încetinitor."
+    }
+   ],
+   "risks": [
+    {
+     "label": "Fețe ale străinilor în prim-plan",
+     "blocker": false
+    }
+   ],
+   "quality": {
+    "light": 8,
+    "sharpness": 7,
+    "framing": 6
+   },
+   "hook": "Primele 2 secunde din cadrul 2, cu cei trei zâmbind larg și paharul roz în față, dar fără brand nu are rost ca hook pentru dare.",
+   "use": "Clipul nu respectă dare-ul Coca-Cola; poate fi folosit ca conținut general de prietenie și vară pentru un cont de lifestyle, dar nu pentru brand.",
+   "score": 25
+  },
+  "seed/9f05c277-af06-47a6-8dc2-468d9786114f.mp4": {
+   "scene": "Trei persoane stau pe plaja cu nisip umed la apus, cu mâinile ridicate și ținându-se de mână, în fața mării.",
+   "frames": [
+    "Trei siluete în contralumină, mâinile ridicate, valuri și soarele care coboară peste mare.",
+    "Grupul ține mâinile sus, cu reflexii în apa de pe nisip, cadrul e încă în siluetă.",
+    "Persoanele stau cu brațele întinse spre cer, marea și cerul portocaliu în fundal."
+   ],
+   "tags": [
+    "plajă la apus",
+    "golden hour",
+    "grup de prieteni",
+    "siluete",
+    "mare",
+    "contralumină",
+    "emoție de bucurie"
+   ],
+   "people": 3,
+   "elements": [
+    {
+     "name": "Apusul pe mare",
+     "found": true,
+     "frame": 1,
+     "note": "Soarele coboară peste mare, cerul e portocaliu-auriu și apusul se vede clar."
+    },
+    {
+     "name": "Gașca în cadru (3+ oameni)",
+     "found": true,
+     "frame": 1,
+     "note": "Trei persoane, toate în cadru, ținându-se de mână."
+    },
+    {
+     "name": "Brățara sau steagul Orange",
+     "found": false,
+     "frame": null,
+     "note": "Nu se vede nicio brățară, steag sau ambalaj Orange; oamenii sunt în siluetă, cu mâinile goale."
+    },
+    {
+     "name": "Fețe luminate de apus",
+     "found": false,
+     "frame": null,
+     "note": "Toți sunt cu spatele, fețele nu se văd, deci nu există bonus."
+    }
+   ],
+   "risks": [],
+   "quality": {
+    "light": 8,
+    "sharpness": 7,
+    "framing": 7
+   },
+   "hook": "Cadrul 1 în primele 2 secunde: siluetele cu mâinile ridicate în contralumină, cu soarele pe mare.",
+   "use": "Potrivit pentru un reel de golden hour cu grupul, dar fără brandul Orange nu poate fi postat ca mesaj de sponsor; poate servi ca fundal de atmosferă pentru echipa de social.",
+   "score": 45
+  },
+  "seed/e33c620d-7183-43dd-bf39-531fdd5344bf.mp4": {
+   "scene": "Un deget apasă și trage de capacul unei doze metalice, pe o suprafață cu picături de apă, în prim-plan extrem, fără alte persoane vizibile.",
+   "frames": [
+    "Deget mare apăsat pe capacul metalic al dozei, lumină difuză, cu picături pe suprafață.",
+    "Inelul de tragere ridicat parțial, deget în cadru, detaliu al aluminiului umed.",
+    "Inelul de tragere ridicat complet deasupra deschizătorului, fundal de picături și galben în partea de jos."
+   ],
+   "tags": [
+    "prim-plan extrem",
+    "doză metalică",
+    "deschidere doză",
+    "picături de apă",
+    "fără persoane",
+    "detaliu macro"
+   ],
+   "people": 1,
+   "elements": [
+    {
+     "name": "Doză sau sticlă Coca-Cola",
+     "found": false,
+     "frame": null,
+     "note": "Se vede o doză metalică, dar fără logo sau ambalaj recunoscut; nu se poate identifica brandul."
+    },
+    {
+     "name": "Logo-ul spre cameră",
+     "found": false,
+     "frame": null,
+     "note": "Niciun logo vizibil; doar un fundal galben și metal."
+    },
+    {
+     "name": "Ciocnit între prieteni",
+     "found": false,
+     "frame": null,
+     "note": "Nu apare nicio altă persoană și nicio ciocnire."
+    },
+    {
+     "name": "Filmat cu încetinitorul",
+     "found": false,
+     "frame": null,
+     "note": "Nu se poate stabili din cadre statice; pare un plan detaliat, dar nu e confirmat ca slow motion."
+    }
+   ],
+   "risks": [
+    {
+     "label": "Deget în prim-plan",
+     "blocker": false
+    }
+   ],
+   "quality": {
+    "light": 7,
+    "sharpness": 7,
+    "framing": 6
+   },
+   "hook": "Cadrul 3, inelul ridicat deasupra dozei cu picături, ca deschidere vizuală rapidă; funcționează ca hook doar dacă urmează ciocnirea.",
+   "use": "Util ca secvență de tranziție pentru un reel despre deschiderea dozei, dar fără brand și fără prieteni nu corespunde dare-ului Cheers cu Coca-Cola; ar trebui refilmat cu logo-ul vizibil și cu ciocnire.",
+   "score": 25
+  }
+ }
+}

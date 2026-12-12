@@ -1,0 +1,16 @@
+{
+  "_note": "Festival grounds on a 360x520 drawing (sea to the east). Shared by the app and scripts/seed-social.mjs.",
+  "bounds": { "north": 43.953, "south": 43.944, "west": 28.633, "east": 28.644 },
+  "size": { "w": 360, "h": 520 },
+  "zones": [
+    { "id": "intrare", "name": "Intrare", "x": 46, "y": 300, "r": 26, "kind": "gate" },
+    { "id": "main", "name": "Main Stage", "x": 150, "y": 130, "r": 48, "kind": "stage" },
+    { "id": "beach", "name": "Beach Stage", "x": 282, "y": 318, "r": 38, "kind": "stage" },
+    { "id": "coca-cola", "name": "Standul Coca-Cola", "x": 196, "y": 246, "r": 22, "kind": "sponsor" },
+    { "id": "food", "name": "Food Court", "x": 112, "y": 330, "r": 32, "kind": "food" },
+    { "id": "nord", "name": "Plaja de Nord", "x": 292, "y": 120, "r": 34, "kind": "beach" },
+    { "id": "vip", "name": "VIP", "x": 205, "y": 58, "r": 24, "kind": "vip" },
+    { "id": "epava", "name": "Epava", "x": 318, "y": 34, "r": 18, "kind": "landmark" },
+    { "id": "camping", "name": "Camping", "x": 96, "y": 462, "r": 40, "kind": "camp" }
+  ]
+}
