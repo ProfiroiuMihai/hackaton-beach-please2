@@ -24,7 +24,7 @@ export default async function FeedPage({ searchParams }: PageProps<"/app/quests/
   const base = questId ? `/app/quests/feed?quest=${questId}&` : "/app/quests/feed?";
 
   return (
-    <div className="absolute inset-0 z-10 bg-black max-sm:fixed">
+    <div className="absolute inset-0 z-10 bg-black unframed:fixed">
       <FeedList items={items} signedIn={Boolean(me)} meId={me?.id} />
       <div className="pointer-events-none absolute inset-x-0 top-0 z-20 px-4 pt-[max(env(safe-area-inset-top),0.75rem)]">
         <div className="pointer-events-auto">

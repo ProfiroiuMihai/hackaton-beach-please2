@@ -42,6 +42,13 @@
   --font-display: var(--font-display);
 }
 
+/* The app shows as a phone frame only on a computer: a window at least 640px wide, used with a mouse or
+   trackpad. A phone held sideways, a foldable or a tablet is wider than that too, but it gets the
+   full-screen app, where a swipe anywhere scrolls the page. src/components/desktop-scroll.tsx uses the
+   same query. */
+@custom-variant framed (@media (min-width: 640px) and (hover: hover) and (pointer: fine));
+@custom-variant unframed (@media not all and (min-width: 640px) and (hover: hover) and (pointer: fine));
+
 html,
 body {
   background: var(--bg);

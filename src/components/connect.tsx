@@ -80,7 +80,7 @@ export function Connect({ me, myCrew }: { me: Me; myCrew: { id: string; name: st
     );
 
   return (
-    <div className="flex min-h-[calc(100dvh-8rem)] flex-col px-5 pt-4 sm:min-h-[740px]">
+    <div className="flex min-h-[calc(100dvh-8rem)] flex-col px-5 pt-4 framed:min-h-[740px]">
       <div className="mx-auto flex gap-1 rounded-full bg-white/[0.06] p-1">
         <button onClick={() => setTab("tap")} className={`flex items-center gap-1.5 rounded-full px-4 py-2 text-[13px] font-bold ${tab === "tap" ? "bg-white text-black" : "text-white/70"}`}>
           <Smartphone size={14} /> Apropie telefoanele

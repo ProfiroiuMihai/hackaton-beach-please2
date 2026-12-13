@@ -9,7 +9,8 @@ export function DesktopScroll() {
   useEffect(() => {
     const frame = document.getElementById("app-frame");
     if (!frame) return;
-    const laptop = window.matchMedia("(min-width: 640px)");
+    // The same test as the `framed:` variant in globals.css.
+    const laptop = window.matchMedia("(min-width: 640px) and (hover: hover) and (pointer: fine)");
     let clickedInFrame = false;
     let snapLock = 0;
 

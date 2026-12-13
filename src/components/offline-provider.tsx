@@ -200,7 +200,7 @@ function NetBar({
     );
   }
   return (
-    <div className="pointer-events-none absolute inset-x-0 top-0 z-40 flex justify-center pt-[max(env(safe-area-inset-top),0.5rem)] max-sm:fixed">
+    <div className="pointer-events-none absolute inset-x-0 top-0 z-40 flex justify-center pt-[max(env(safe-area-inset-top),0.5rem)] unframed:fixed">
       <AnimatePresence>
         {body && (
           <motion.div key={key} initial={{ y: -40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -40, opacity: 0 }} className="pointer-events-auto">

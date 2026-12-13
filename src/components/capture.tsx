@@ -200,7 +200,7 @@ export function Capture({ quest, me, crew, ladder }: { quest: Quest; me: Member;
             </div>
 
             <div className="no-scrollbar flex-1 overflow-y-auto px-4 pb-4">
-              <div className="relative mx-auto aspect-[9/16] max-h-[46dvh] overflow-hidden rounded-3xl bg-surface-2 sm:max-h-[380px]">
+              <div className="relative mx-auto aspect-[9/16] max-h-[46dvh] overflow-hidden rounded-3xl bg-surface-2 framed:max-h-[380px]">
                 {clip ? (
                   <video src={clip.url} playsInline autoPlay loop muted className="h-full w-full object-cover" />
                 ) : (
@@ -450,7 +450,7 @@ function Screen({ children }: { children: React.ReactNode }) {
       animate={{ y: 0 }}
       exit={{ y: "100%" }}
       transition={{ type: "spring", stiffness: 320, damping: 34 }}
-      className="absolute inset-0 z-50 flex flex-col bg-bg max-sm:fixed"
+      className="absolute inset-0 z-50 flex flex-col bg-bg unframed:fixed"
     >
       {children}
     </motion.div>
@@ -459,7 +459,7 @@ function Screen({ children }: { children: React.ReactNode }) {
 
 export function Sheet({ children, onClose }: { children: React.ReactNode; onClose: () => void }) {
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="absolute inset-0 z-50 flex items-end bg-black/60 max-sm:fixed" onClick={onClose}>
+    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="absolute inset-0 z-50 flex items-end bg-black/60 unframed:fixed" onClick={onClose}>
       <motion.div
         initial={{ y: "100%" }}
         animate={{ y: 0 }}

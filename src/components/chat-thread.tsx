@@ -117,7 +117,7 @@ export function ChatThread({ agent }: { agent: AgentView }) {
           e.preventDefault();
           send(draft);
         }}
-        className="absolute inset-x-3 bottom-[calc(env(safe-area-inset-bottom)+5.9rem)] z-30 mx-auto flex max-w-[404px] items-center gap-2 max-sm:fixed"
+        className="absolute inset-x-3 bottom-[calc(env(safe-area-inset-bottom)+5.9rem)] z-30 mx-auto flex max-w-[404px] items-center gap-2 unframed:fixed"
       >
         <input
           value={draft}

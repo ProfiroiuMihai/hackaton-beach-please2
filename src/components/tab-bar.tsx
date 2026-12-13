@@ -18,7 +18,7 @@ export function TabBar() {
   const path = usePathname();
   const active = (href: string) => (href === "/app" ? path === "/app" : path.startsWith(href) || (href === "/app/me" && path.startsWith("/app/chat")));
   return (
-    <nav className="safe-bottom pointer-events-none absolute inset-x-0 bottom-0 z-30 px-3 max-sm:fixed">
+    <nav className="safe-bottom pointer-events-none absolute inset-x-0 bottom-0 z-30 px-3 unframed:fixed">
       <ul className="glass pointer-events-auto mx-auto flex max-w-[404px] items-center justify-between rounded-[30px] p-1.5">
         {tabs.map(({ href, label, icon: Icon, dot }) => {
           const on = active(href);
