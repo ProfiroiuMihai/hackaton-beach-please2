@@ -38,6 +38,8 @@ Everything lives in the `quests` schema of the shared Supabase project (nothing 
 
 "Resetează demo-ul" on the dashboard home removes everything the audience created and keeps the prepared data.
 
+`/app/demo` logs you in as Alex, a ready-made account: crew "Gașca de pe Dig" (5 people, code DEMO), dares done alone and with the crew, 340 confirmed points and 120 waiting for the evening check. Each visit puts the account back as it was (`src/lib/demo-account.ts`). `?next=/app/quests/crew` opens the crew page instead of the profile.
+
 Phone cameras need HTTPS (deploy to Vercel). On plain http the app falls back to the phone's own camera app.
 
 ## Install on a phone (testers)
