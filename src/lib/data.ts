@@ -220,9 +220,28 @@ export async function getClips(opts: ClipOpts = {}): Promise<Clip[]> {
   return rows.map((s) => ({ ...toClip(s, mine), participantPhoto: photos.get(s.participant_id) ?? null }));
 }
 
+// The first clips of "Top azi", in this order, whatever their 🔥 count: the feed the pitch opens on.
+// Seed clips, so "Resetează demo-ul" keeps them; a reseed of the clips gives them new ids.
+export const FEED_PINS = [
+  "6de1219d-c571-427c-80d8-72999472adfb", // Mihai · Mâinile sus la Yeat: confetti, lumini de scenă, mâinile sus
+  "223de093-4e1a-48be-bf4e-7ecafeea0f69", // Alexia · Cursa în spate: gașca se cară în spate pe plajă
+  "c55832c5-1880-4624-a234-46d81518a832", // Ilinca · Golden hour cu Orange
+];
+
+export function sortTop(clips: Clip[], pins: string[] = []) {
+  const pin = (c: Clip) => (pins.includes(c.id) ? pins.indexOf(c.id) : pins.length);
+  return clips.sort((a, b) => pin(a) - pin(b) || b.fires - a.fires || (b.score ?? 0) - (a.score ?? 0));
+}
+
 export async function getFeed(opts: { sort?: "top" | "new"; questId?: string; meId?: string; limit?: number } = {}) {
   const clips = await getClips({ feed: true, questId: opts.questId, meId: opts.meId, limit: 80 });
-  if (opts.sort !== "new") clips.sort((a, b) => b.fires - a.fires || (b.score ?? 0) - (a.score ?? 0));
+  if (opts.sort !== "new") {
+    const pins = opts.questId ? [] : FEED_PINS;
+    // The 80 newest clips may leave out an older pinned one: fetch it on its own.
+    const missing = pins.filter((id) => !clips.some((c) => c.id === id));
+    if (missing.length) clips.push(...(await getClips({ feed: true, ids: missing, meId: opts.meId })));
+    sortTop(clips, pins);
+  }
   return clips.slice(0, opts.limit ?? 40);
 }
 

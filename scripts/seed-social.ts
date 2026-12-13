@@ -16,6 +16,9 @@ const CREWS = [
   { name: "Sarmale pe Plajă", emoji: "🌯", color: "#ffc94d", members: ["Carla", "Luca", "Irina"] },
   { name: "Duo Dinamita", emoji: "🧨", color: "#ff453a", members: ["Daria", "Sebi"] },
 ];
+// The jury's crew: the 4 QR codes on the pitch's demo slide open /app/quests/crew/join/GASCA.
+// A seed crew, so "Resetează demo-ul" keeps it; re-runs keep it too, with whoever already joined.
+const JURY_CREW = { name: "Gașca", emoji: "🔥", color: "#00ff00", code: "GASCA" };
 const CROSS = [
   ["Paul", "Sara"],
   ["Mihnea", "Andrei"],
@@ -39,7 +42,9 @@ async function main() {
   const ids = people.map((p) => p.id);
 
   // Crews
-  await db.from("crews").delete().eq("is_seed", true);
+  await db.from("crews").delete().eq("is_seed", true).neq("code", JURY_CREW.code);
+  const { error: je } = await db.from("crews").upsert({ ...JURY_CREW, is_seed: true }, { onConflict: "code", ignoreDuplicates: true });
+  if (je) throw je;
   const crewOf = new Map<string, string>();
   for (const c of CREWS) {
     const members = c.members.map((n) => byName.get(n)).filter(Boolean) as string[];
